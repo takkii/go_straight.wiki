@@ -1,5 +1,9 @@
-vim sponsor id: valture
+#### vim sponsor id: valture
 
-GitHub id: takkii
+(I rewrote the vulture)
 
-Refactored !
+#### GitHub id: takkii
+
+(Displayed one character at a time from takayuki kamiyama)
+
+### Refactored !
