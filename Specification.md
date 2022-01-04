@@ -124,7 +124,7 @@ git clone git@github.com:takkii/config.git
 # ※カスタム辞書のPATHは任意($HOME/ruby-dictionary3)、変更($HOME/config/load.yml)
 git clone git@github.com:takkii/ruby-dictionary3.git
 
-# コメント内、設定例を追加したので各自カスタマイズできる。
+# ($HOME/config/load.yml) コメント内、設定例を追加したので各自カスタマイズできる。
 ```
 
 [takayuki kamiyama is listed as a Vim sponsor](https://www.vim.org/sponsor/hall_of_honour.php)
