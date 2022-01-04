@@ -108,7 +108,7 @@ git clone https://github.com/takkii/go_straight.git
 set runtimepath^=~/go_straight
 ```
 
-#### [辞書探し](https://github.com/takkii/config)
+#### [辞書探し](https://github.com/takkii/config)、(GitHub_version: v1.3.3 ~)
 
 ※ 手動で[カスタム辞書(例:ruby-dictionary3)](https://github.com/takkii/ruby-dictionary3)へPATHをつなぐことができるようになりました。
 
