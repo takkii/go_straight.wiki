@@ -110,7 +110,7 @@ set runtimepath^=~/go_straight
 
 #### [辞書探し](https://github.com/takkii/config)
 
-手動で[カスタム辞書(例:ruby-dictionary3)](https://github.com/takkii/ruby-dictionary3)へPATHをつなぐことができるようになりました。
+※ 手動で[カスタム辞書(例:ruby-dictionary3)](https://github.com/takkii/ruby-dictionary3)へPATHをつなぐことができるようになりました。
 
 ```markdown
 cd $HOME
@@ -118,10 +118,10 @@ cd $HOME
 # デフォルトの辞書 ($HOME/go_straight)
 git clone git@github.com:takkii/go_straight.git
 
-# 辞書の場所は手動で設定
+# 設定ファイルの場所は固定($HOME/config)
 git clone git@github.com:takkii/config.git
 
-# ※カスタム辞書 
+# ※カスタム辞書のPATHは任意($HOME/ruby-dictionary3)、変更($HOME/config/load.yml)
 git clone git@github.com:takkii/ruby-dictionary3.git
 
 # コメント内、設定例を追加したので各自カスタマイズできる。
