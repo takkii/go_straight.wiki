@@ -123,6 +123,7 @@ git clone git@github.com:takkii/ruby-dictionary3.git
 # アンインストーラ
 curl https://raw.githubusercontent.com/takkii/go_straight/main/uninstall.rb > uninstaller.rb
 ruby uninstaller.rb
+rm uninstaller.rb
 
 # ($HOME/config/load.yml) コメント内、設定例を追加したので各自カスタマイズできる。
 ```
