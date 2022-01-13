@@ -102,28 +102,44 @@ set runtimepath^=~/go_straight
 
 ※ [カスタム辞書(例:ruby-dictionary3)](https://github.com/takkii/ruby-dictionary3)へPATHをつなぐことができるようになりました。
 
-```markdown
-cd $HOME
+#### 初期設定
 
+```markdown
 # デフォルトの辞書 ($HOME/go_straight)
+cd $HOME
 git clone git@github.com:takkii/go_straight.git
 cd go_straight
 ruby install.rb
+```
 
+#### カスタム設定
+
+```markdown
 # 設定ファイルの場所は固定($HOME/config)
+cd $HOME
 curl https://raw.githubusercontent.com/takkii/go_straight/main/install.rb > installer.rb
 ruby installer.rb
 rm installer.rb
+```
 
+#### カスタム設定 (ruby-dictionary3編)
+
+```markdown
 # ※カスタム辞書のPATHは任意($HOME/ruby-dictionary3)、変更($HOME/config/load.yml)
+cd $HOME
 git clone git@github.com:takkii/ruby-dictionary3.git
+```
 
+#### 既存のconfigフォルダを消す
+
+```markdown
 # アンインストーラ (installer.rb / 削除処理実行)
+cd $HOME
 curl https://raw.githubusercontent.com/takkii/go_straight/main/uninstall.rb > uninstaller.rb
 ruby uninstaller.rb
 rm uninstaller.rb
-
-# ($HOME/config/load.yml) コメント内、設定例を追加したので各自カスタマイズできる。
 ```
+
+※ ($HOME/config/load.yml) コメント内、設定例を追加したので各自カスタマイズできる。
 
 [takayuki kamiyama is listed as a Vim sponsor](https://www.vim.org/sponsor/hall_of_honour.php)
