@@ -130,7 +130,7 @@ cd $HOME
 git clone git@github.com:takkii/ruby-dictionary3.git
 ```
 
-#### 既存のconfigフォルダを消す
+#### 既存configフォルダを消す、installer.rbで最初に実行される
 
 ```markdown
 # アンインストーラ (installer.rb / 削除処理実行)
