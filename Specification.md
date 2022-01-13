@@ -71,7 +71,7 @@ repo = 'takkii/go_straight'
 #### vim-plug install
 
 ```VimL
-Plug 'takkii/go_straight'
+Plug 'takkii/go_straight', { 'do': 'ruby ./install.rb' }
 ```
 
 ※ 其の壱にdaskを含めました。すでにプラグインが入っていれば要りません。
