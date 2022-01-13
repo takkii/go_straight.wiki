@@ -113,8 +113,6 @@ ruby install.rb
 # 設定ファイルの場所は固定($HOME/config)
 curl https://raw.githubusercontent.com/takkii/go_straight/main/install.rb > installer.rb
 ruby installer.rb
-
-# 削除、installer.rb
 rm installer.rb
 
 # ※カスタム辞書のPATHは任意($HOME/ruby-dictionary3)、変更($HOME/config/load.yml)
