@@ -120,7 +120,7 @@ rm installer.rb
 # ※カスタム辞書のPATHは任意($HOME/ruby-dictionary3)、変更($HOME/config/load.yml)
 git clone git@github.com:takkii/ruby-dictionary3.git
 
-# アンインストーラ
+# アンインストーラ (installer.rb / 削除処理実行)
 curl https://raw.githubusercontent.com/takkii/go_straight/main/uninstall.rb > uninstaller.rb
 ruby uninstaller.rb
 rm uninstaller.rb
