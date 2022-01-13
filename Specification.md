@@ -54,6 +54,8 @@ repo = 'takkii/go_straight'
 build = 'pip3 install -r requirements.txt'
 ```
 
+※ install.pyは消しました。
+
 ```markdown
 ※ build = '...' は、初回のみの使用です。
 2度目からはコメント#化してください。Vimでメッセージが流れます。
@@ -72,7 +74,7 @@ repo = 'takkii/go_straight'
 Plug 'takkii/go_straight'
 ```
 
-※ 其の壱,其の弐にdaskを含めました。すでにプラグインが入っていれば要りません。
+※ 其の壱にdaskを含めました。すでにプラグインが入っていれば要りません。
 
 #### 自動的に探す、ロードパス
 
@@ -98,7 +100,7 @@ set runtimepath^=~/go_straight
 
 #### [辞書探し](https://github.com/takkii/config)、(GitHub_version: v1.3.3 ~)
 
-※ 手動で[カスタム辞書(例:ruby-dictionary3)](https://github.com/takkii/ruby-dictionary3)へPATHをつなぐことができるようになりました。
+※ [カスタム辞書(例:ruby-dictionary3)](https://github.com/takkii/ruby-dictionary3)へPATHをつなぐことができるようになりました。
 
 ```markdown
 cd $HOME
@@ -107,11 +109,11 @@ cd $HOME
 git clone git@github.com:takkii/go_straight.git
 
 # 設定ファイルの場所は固定($HOME/config)
-cd go_straight
+curl https://raw.githubusercontent.com/takkii/go_straight/main/install.rb > installer.rb
 ruby install.rb
 
-# OR、または
-git clone git@github.com:takkii/config.git
+# 削除、installer.rb
+rm installer.rb
 
 # ※カスタム辞書のPATHは任意($HOME/ruby-dictionary3)、変更($HOME/config/load.yml)
 git clone git@github.com:takkii/ruby-dictionary3.git
