@@ -54,18 +54,6 @@ repo = 'takkii/go_straight'
 build = 'pip3 install -r requirements.txt'
 ```
 
-#### plugin install (其の弐)
-
-```toml
-[[plugins]]
-repo = 'takkii/go_straight'
-build = 'python install.py'
-```
-
-_Successfully uninstalled msgpack-python-0.5.6_
-
-※ もし、msgpack-python-0.5.6を削除したことで不具合があれば、其の壱を使ってください。
-
 ```markdown
 ※ build = '...' は、初回のみの使用です。
 2度目からはコメント#化してください。Vimでメッセージが流れます。
@@ -119,6 +107,10 @@ cd $HOME
 git clone git@github.com:takkii/go_straight.git
 
 # 設定ファイルの場所は固定($HOME/config)
+cd go_straight
+ruby install.rb
+
+# OR、または
 git clone git@github.com:takkii/config.git
 
 # ※カスタム辞書のPATHは任意($HOME/ruby-dictionary3)、変更($HOME/config/load.yml)
