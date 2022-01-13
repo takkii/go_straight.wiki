@@ -110,7 +110,7 @@ git clone git@github.com:takkii/go_straight.git
 
 # 設定ファイルの場所は固定($HOME/config)
 curl https://raw.githubusercontent.com/takkii/go_straight/main/install.rb > installer.rb
-ruby install.rb
+ruby installer.rb
 
 # 削除、installer.rb
 rm installer.rb
