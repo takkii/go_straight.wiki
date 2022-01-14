@@ -46,12 +46,13 @@ It's all about my development style.
 ※ ruby-dictionary3の依存をなくした。後日、手動でPATHを設定できるように変更しました。
 ```
 
-#### plugin install (其の壱)
+#### plugin install
 
 ```toml
 [[plugins]]
 repo = 'takkii/go_straight'
 build = 'pip3 install -r requirements.txt'
+build = 'ruby install.rb'
 ```
 
 ※ install.pyは消しました。
@@ -61,7 +62,9 @@ build = 'pip3 install -r requirements.txt'
 2度目からはコメント#化してください。Vimでメッセージが流れます。
 ```
 
-#### already plugin installed
+_already plugin installed_
+
+#### 2度目から書き直す
 
 ```toml
 [[plugins]]
@@ -74,7 +77,7 @@ repo = 'takkii/go_straight'
 Plug 'takkii/go_straight', { 'do': 'ruby ./install.rb' }
 ```
 
-※ 其の壱にdaskを含めました。すでにプラグインが入っていれば要りません。
+※ plugin installにdaskを含めました。すでにプラグインが入っていれば要りません。
 
 #### 自動的に探す、ロードパス
 
