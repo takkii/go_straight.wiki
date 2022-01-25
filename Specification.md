@@ -72,7 +72,7 @@ _already plugin installed_
 repo = 'takkii/go_straight'
 ```
 
-#### 設定ファイルはホームディレクトリでもよい
+#### プラグインマネージャーに含めずホームディレクトリでもよい
 
 ```toml
 repo = 'takkii/config'
