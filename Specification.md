@@ -51,6 +51,7 @@ It's all about my development style.
 ```toml
 [[plugins]]
 repo = 'takkii/go_straight'
+repo = 'takkii/config'
 build = 'pip3 install -r requirements.txt'
 build = 'ruby install.rb'
 ```
@@ -69,6 +70,12 @@ _already plugin installed_
 ```toml
 [[plugins]]
 repo = 'takkii/go_straight'
+```
+
+#### 設定ファイルはホームディレクトリでもよい
+
+```toml
+repo = 'takkii/config'
 ```
 
 #### vim-plug install
