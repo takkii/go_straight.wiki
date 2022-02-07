@@ -157,6 +157,12 @@ rm uninstaller.rb
 rm -rf go_straight
 ```
 
+#### Pythonを新しくしたとき
+
+```markdown
+ruby PyLibIn.rb
+```
+
 ※ ($HOME/config/load.yml) コメント内、設定例を追加したので各自カスタマイズできる。
 
 [takayuki kamiyama is listed as a Vim sponsor](https://www.vim.org/sponsor/hall_of_honour.php)
