@@ -157,11 +157,13 @@ rm uninstaller.rb
 rm -rf go_straight
 ```
 
-#### Pythonを新しくしたとき
+#### Python3をwindowsで新しくしたとき
 
 ```markdown
 ruby PyLibIn.rb
 ```
+
+依存ライブラリが入ります、ビルドメッセージを確認願います。
 
 ※ ($HOME/config/load.yml) コメント内、設定例を追加したので各自カスタマイズできる。
 
