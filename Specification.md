@@ -163,4 +163,4 @@ rm -rf go_straight
 
 #### 動作動画 (deoplete + deoplete-tabnine + go_straight)
 
-![テキストエディタ](https://github.com/takkii/go_straight/blob/main/img/gvim_win_deoplete_go_straight.gif)
+![テキストエディタ](https://github.com/takkii/photo/blob/main/images/gvim_win_deoplete_go_straight.gif)
