@@ -127,7 +127,7 @@ ruby install.rb
 ```markdown
 # 設定ファイルの場所は固定($HOME/config)
 cd $HOME
-curl https://raw.githubusercontent.com/takkii/go_straight/main/install.rb > installer.rb
+curl https://raw.githubusercontent.com/takkii/go_straight/main/install.rb > install.rb
 ruby installer.rb
 rm installer.rb
 ```
@@ -145,7 +145,7 @@ git clone git@github.com:takkii/ruby-dictionary3.git
 ```markdown
 # アンインストーラ (installer.rb / 削除処理実行)
 cd $HOME
-curl https://raw.githubusercontent.com/takkii/go_straight/main/uninstall.rb > uninstaller.rb
+curl https://raw.githubusercontent.com/takkii/go_straight/main/uninstall.rb > uninstall.rb
 ruby uninstaller.rb
 rm uninstaller.rb
 ```
