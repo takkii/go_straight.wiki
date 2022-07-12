@@ -46,6 +46,10 @@ It's all about my development style.
 ※ ruby-dictionary3の依存をなくした。後日、手動でPATHを設定できるように変更しました。
 ```
 
+#### after python install example
+
+> C:\Python3\python.exe -m pip install --upgrade pip
+
 #### plugin install
 
 ```toml
