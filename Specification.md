@@ -115,11 +115,21 @@ set runtimepath^=~/go_straight
 #### 初期設定
 
 ```markdown
-# デフォルトの辞書 ($HOME/go_straight)
+# デフォルトの辞書 ($HOME/config)
 cd $HOME
 git clone git@github.com:takkii/go_straight.git
 cd go_straight
 ruby install.rb
+```
+
+#### 辞書フォルダを消す
+
+```markdown
+# デフォルトの辞書 ($HOME/config)
+cd $HOME
+git clone git@github.com:takkii/go_straight.git
+cd go_straight
+ruby uninstall.rb
 ```
 
 #### カスタム設定
@@ -128,8 +138,8 @@ ruby install.rb
 # 設定ファイルの場所は固定($HOME/config)
 cd $HOME
 curl https://raw.githubusercontent.com/takkii/go_straight/main/install.rb > install.rb
-ruby installer.rb
-rm installer.rb
+ruby install.rb
+rm install.rb
 ```
 
 #### カスタム設定 (ruby-dictionary3編)
@@ -146,8 +156,8 @@ git clone git@github.com:takkii/ruby-dictionary3.git
 # アンインストーラ (installer.rb / 削除処理実行)
 cd $HOME
 curl https://raw.githubusercontent.com/takkii/go_straight/main/uninstall.rb > uninstall.rb
-ruby uninstaller.rb
-rm uninstaller.rb
+ruby uninstall.rb
+rm uninstall.rb
 ```
 
 #### ホームのgo_straightディレクトリ
@@ -160,7 +170,7 @@ rm -rf go_straight
 #### Python3をwindowsで新しくしたとき
 
 ```markdown
-ruby PyLibIn.rb
+ruby require.rb
 ```
 
 依存ライブラリが入ります、ビルドメッセージを確認願います。
