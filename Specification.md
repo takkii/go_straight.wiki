@@ -55,9 +55,9 @@ It's all about my development style.
 ```toml
 [[plugins]]
 repo = 'takkii/go_straight'
-repo = 'takkii/config'
-build = 'pip3 install -r requirements.txt'
+build = 'ruby require.rb'
 build = 'ruby install.rb'
+repo = 'takkii/config'
 ```
 
 ※ install.pyは消しました。
@@ -174,10 +174,9 @@ rm -rf go_straight
 #### Python3をwindowsで新しくしたとき
 
 ```markdown
+# 依存ライブラリが入ります、処理後のメッセージを確認願います。
 ruby require.rb
 ```
-
-依存ライブラリが入ります、ビルドメッセージを確認願います。
 
 ※ ($HOME/config/load.yml) コメント内、設定例を追加したので各自カスタマイズできる。
 
