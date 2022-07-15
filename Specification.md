@@ -57,7 +57,6 @@ It's all about my development style.
 ```toml
 [[plugins]]
 repo = 'takkii/go_straight'
-build = 'ruby require.rb'
 build = 'ruby install.rb'
 repo = 'takkii/config'
 ```
@@ -164,20 +163,6 @@ cd $HOME
 curl https://raw.githubusercontent.com/takkii/go_straight/main/uninstall.rb > uninstall.rb
 ruby uninstall.rb
 rm uninstall.rb
-```
-
-#### ホームのgo_straightディレクトリ
-
-```markdown
-# インストーラ、アンインストーラ使用後消しても良い
-rm -rf go_straight
-```
-
-#### Python3をwindowsで新しくしたとき
-
-```markdown
-# 依存ライブラリが入ります、処理後のメッセージを確認願います。
-ruby require.rb
 ```
 
 ※ ($HOME/config/load.yml) コメント内、設定例を追加したので各自カスタマイズできる。
