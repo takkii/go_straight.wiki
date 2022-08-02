@@ -61,15 +61,6 @@ build = 'ruby install.rb'
 repo = 'takkii/config'
 ```
 
-※ install.pyは消しました。
-
-```markdown
-※ build = '...' は、初回のみの使用です。
-2度目からはコメント#化してください。Vimでメッセージが流れます。
-```
-
-_already plugin installed_
-
 #### 2度目から書き直す
 
 ```toml
