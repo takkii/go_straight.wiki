@@ -43,6 +43,7 @@ It's all about my development style.
 ・ 特微量エンジニアリングを意識する
 ・ Rubyを書きやすく変更する → requireできるファイルパスを辞書に追加しました。
 ・ sortとitemgetterを使用することで高速化を図りました。
+・ 読み込む辞書のファイルはCSV形式に限定しました。(エクセルなど表計算ソフトで管理するためです。)
 
 ※ pandasとdaskで並列分散処理を取り込み → 分散数を1からコア数に変更しました。
 ※ ruby-dictionary3の依存をなくした。後日、手動でPATHを設定できるように変更しました。
@@ -136,14 +137,6 @@ cd $HOME
 curl https://raw.githubusercontent.com/takkii/go_straight/main/install.rb > install.rb
 ruby install.rb
 rm install.rb
-```
-
-#### カスタム設定 (ruby-dictionary3編)
-
-```markdown
-# ※カスタム辞書のPATHは任意($HOME/ruby-dictionary3)、変更($HOME/config/load.yml)
-cd $HOME
-git clone git@github.com:takkii/ruby-dictionary3.git
 ```
 
 #### 既存configフォルダを消す、installer.rbで最初に実行される
