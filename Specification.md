@@ -151,6 +151,16 @@ rm uninstall.rb
 
 ※ ($HOME/config/load.yml) コメント内、設定例を追加したので各自カスタマイズできる。
 
+### pyenv
+
+> ERROR: The Python ssl extension was not compiled. Missing the OpenSSL lib?
+
+```markdown
+CFLAGS="-I$(brew --prefix openssl)/include" LDFLAGS="-L$(brew --prefix openssl)/lib" pyenv install -v 3.10.6
+```
+
+※ これでインストールできる。バージョンを変えてもよい。
+
 [takayuki kamiyama is listed as a Vim sponsor](https://www.vim.org/sponsor/hall_of_honour.php)
 
 #### 動作動画 (deoplete + deoplete-tabnine + go_straight)
