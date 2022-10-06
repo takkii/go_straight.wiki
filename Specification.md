@@ -156,7 +156,7 @@ rm uninstall.rb
 > ERROR: The Python ssl extension was not compiled. Missing the OpenSSL lib?
 
 ```markdown
-CFLAGS="-I$(brew --prefix openssl)/include" LDFLAGS="-L$(brew --prefix openssl)/lib" pyenv install -v 3.10.6
+CFLAGS="-I$(brew --prefix openssl)/include" LDFLAGS="-L$(brew --prefix openssl)/lib" pyenv install -v 3.10.7
 ```
 
 ※ これでインストールできる。バージョンを変えてもよい。
