@@ -24,7 +24,6 @@ It's all about my development style.
 
 #### 仕様
 
-- [x] Python3で機能追加できそうなことを試しました。
 - [x] Rubyを書きやすく変更する → requireできるファイルパスを辞書に追加しました。
 - [x] sortとitemgetterを使用することで高速化を図りました。
 - [x] 読み込む辞書のファイルはCSV形式に限定しました。
@@ -34,7 +33,7 @@ It's all about my development style.
 - [x] skl_straight.py、機械学習を行います。学習先PATHは、コメントアウトで変更可能です。
 - [x] バージョン番号を廃止しました。日付でHEADを管理します。
 - [x] Python、3.5以上に対応です。3.4以下では例外が発生します。
-- [x] Python4のときは、ユーザテストをしてから条件分岐を更新します。
+- [x] Python4がリリースされたとき、ユーザテスト後に条件分岐を更新します。
 
 #### Vim/Sponsor
 
