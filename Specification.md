@@ -12,8 +12,6 @@ issuesはありません、PRは拒否します。
 
 > Unlike totolot, go_straight does not accept changes other than its own; it rejects all PR.
 
-_※ deopleteでRuby辞書補完の最小構成です_
-
 ```markdown
 ※ 日本語
 すべては自分の開発スタイルのためです。
@@ -22,7 +20,7 @@ _※ deopleteでRuby辞書補完の最小構成です_
 It's all about my development style.
 ```
 
-### バージョン推移
+#### バージョン推移
 
 ```markdown
 1x.2x.3x.4x.5x
@@ -36,133 +34,17 @@ It's all about my development style.
 → 最新は更新した日付です。
 ```
 
-### 仕様
+#### 仕様
 
-```markdown
-・ Python3で機能追加できそうなことを試す
-・ 特微量エンジニアリングを意識する
-・ Rubyを書きやすく変更する → requireできるファイルパスを辞書に追加しました。
-・ sortとitemgetterを使用することで高速化を図りました。
-・ 読み込む辞書のファイルはCSV形式に限定しました。(エクセルなど表計算ソフトで管理するためです。)
+- [x] Python3で機能追加できそうなことを試しました。
+- [x] Rubyを書きやすく変更する → requireできるファイルパスを辞書に追加しました。
+- [x] sortとitemgetterを使用することで高速化を図りました。
+- [x] 読み込む辞書のファイルはCSV形式に限定しました。
+- [x] pandasとdaskで並列分散処理を取り込み → 分散数を1からコア数に変更しました。
+- [x] ruby-dictionary3の依存を解消し、辞書ファイルのPATHを固定しました。
+- [x] go_straight.pyとは別にskl_straight.pyを作成しました。
+- [x] skl_straight.py、機械学習を行うための試行錯誤先です。
 
-※ pandasとdaskで並列分散処理を取り込み → 分散数を1からコア数に変更しました。
-※ ruby-dictionary3の依存をなくした。後日、手動でPATHを設定できるように変更しました。
-```
-
-#### after python install example
-
-> C:\Python3\python.exe -m pip install --upgrade pip
-
-#### plugin install
-
-```toml
-[[plugins]]
-repo = 'takkii/go_straight'
-build = 'ruby install.rb'
-repo = 'takkii/config'
-```
-
-#### 2度目から書き直す
-
-```toml
-[[plugins]]
-repo = 'takkii/go_straight'
-```
-
-#### プラグインマネージャーに含めずホームディレクトリでもよい
-
-```toml
-repo = 'takkii/config'
-```
-
-#### vim-plug install
-
-```VimL
-Plug 'takkii/go_straight', { 'do': 'ruby ./install.rb' }
-```
-
-※ plugin installにdaskを含めました。すでにプラグインが入っていれば要りません。
-
-#### 自動的に探す、ロードパス
-
-```markdown
-~/.vim/.cache/dein/
-~/.vim
-~/.cache/dein
-~/.config/nvim/.cache/dein/
-~/.config/nvim/
-```
-
-※ [公式](https://github.com/Shougo/dein.vim)を参考にdeinを設置してください。
-
-#### 作業用ディレクトリ変更
-
-```markdown
-cd $HOME
-git clone https://github.com/takkii/go_straight.git
-
-.vimrc
-set runtimepath^=~/go_straight
-```
-
-#### [辞書探し](https://github.com/takkii/config)、(GitHub_version: v1.3.3 ~)
-
-※ [カスタム辞書(例:ruby-dictionary3)](https://github.com/takkii/ruby-dictionary3)へPATHをつなぐことができるようになりました。
-
-#### 初期設定
-
-```markdown
-# デフォルトの辞書 ($HOME/config)
-cd $HOME
-git clone git@github.com:takkii/go_straight.git
-cd go_straight
-ruby install.rb
-```
-
-#### 辞書フォルダを消す
-
-```markdown
-# デフォルトの辞書 ($HOME/config)
-cd $HOME
-git clone git@github.com:takkii/go_straight.git
-cd go_straight
-ruby uninstall.rb
-```
-
-#### カスタム設定
-
-```markdown
-# 設定ファイルの場所は固定($HOME/config)
-cd $HOME
-curl https://raw.githubusercontent.com/takkii/go_straight/main/install.rb > install.rb
-ruby install.rb
-rm install.rb
-```
-
-#### 既存configフォルダを消す、installer.rbで最初に実行される
-
-```markdown
-# アンインストーラ (installer.rb / 削除処理実行)
-cd $HOME
-curl https://raw.githubusercontent.com/takkii/go_straight/main/uninstall.rb > uninstall.rb
-ruby uninstall.rb
-rm uninstall.rb
-```
-
-※ ($HOME/config/load.yml) コメント内、設定例を追加したので各自カスタマイズできる。
-
-### pyenv
-
-> ERROR: The Python ssl extension was not compiled. Missing the OpenSSL lib?
-
-```markdown
-CFLAGS="-I$(brew --prefix openssl)/include" LDFLAGS="-L$(brew --prefix openssl)/lib" pyenv install -v 3.10.8
-```
-
-※ これでインストールできる。バージョンを変えてもよい。
+#### Vim/Sponsor
 
 [takayuki kamiyama is listed as a Vim sponsor](https://www.vim.org/sponsor/hall_of_honour.php)
-
-#### 動作動画 (deoplete + deoplete-tabnine + go_straight)
-
-![テキストエディタ](https://github.com/takkii/photo/blob/main/images/gvim_win_deoplete_go_straight.gif)
