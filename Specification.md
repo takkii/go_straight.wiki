@@ -36,6 +36,10 @@ It's all about my development style.
 - [x] Python4がリリースされたとき、ユーザテスト後に条件分岐を更新します。
 - [x] $HOME/config、ホームフォルダからconfigをロードするときのみrealと同じ動作をします。
 
+> :h go_straigh@ja
+
+日本語のヘルプを用意しました。
+
 #### Vim/Sponsor
 
 [takayuki kamiyama is listed as a Vim sponsor](https://www.vim.org/sponsor/hall_of_honour.php)
