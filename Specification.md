@@ -22,6 +22,10 @@ issuesはありません、PRは拒否します。
 It's all about my development style.
 ```
 
+> :h go_straight@ja
+
+日本語のヘルプを用意しました。
+
 #### 仕様
 
 - [x] Rubyを書きやすく変更する → requireできるファイルパスを辞書に追加しました。
@@ -35,10 +39,6 @@ It's all about my development style.
 - [x] Python、3.5以上に対応です。3.4以下では例外が発生します。
 - [x] Python4がリリースされたとき、ユーザテスト後に条件分岐を更新します。
 - [x] $HOME/config、ホームフォルダからconfigをロードするときのみrealと同じ動作をします。
-
-> :h go_straigh@ja
-
-日本語のヘルプを用意しました。
 
 #### Vim/Sponsor
 
