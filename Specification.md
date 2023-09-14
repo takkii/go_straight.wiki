@@ -24,7 +24,11 @@ It's all about my development style.
 
 > :h go_straight@ja
 
-日本語のヘルプを用意しました。
+日本語ヘルプを閲覧できます。
+
+> :h go_straight@en
+
+英語ヘルプを閲覧できます。
 
 #### 仕様
 
@@ -36,7 +40,7 @@ It's all about my development style.
 - [x] go_straight.pyとは別にskl_straight.pyを作成しました。
 - [x] skl_straight.py、機械学習を行います。学習先PATHは、コメントアウトで変更可能です。
 - [x] バージョン番号を廃止しました。日付でHEADを管理します。
-- [x] Python、3.5以上に対応です。3.4以下では例外が発生します。
+- [x] Python3.5以上に対応です。3.4以下では例外が発生します。(3.5≦go_straight＜4.0)
 - [x] Python4がリリースされたとき、ユーザテスト後に条件分岐を更新します。
 - [x] $HOME/config、ホームフォルダからconfigをロードするときのみrealと同じ動作をします。
 
