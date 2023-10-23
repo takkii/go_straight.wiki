@@ -43,7 +43,8 @@ It's all about my development style.
 - [x] Python3.5以上に対応です。3.4以下では例外が発生します。(3.5≦go_straight＜4.0)
 - [x] Python4がリリースされたとき、ユーザテスト後に条件分岐を更新します。
 - [x] $HOME/config、ホームフォルダからconfigをロードするときのみrealと同じ動作をします。
-- [x] GitHub Actionsでユニットテストを追加しました。Pythonのバージョンをチェックします。
+- [x] GitHub Actions、ユニットテストを追加しました。Pythonのバージョンをチェックします。
+- [x] GitHub Actions、Python Packageとしてバッジを追加しました。
 
 #### Vim/Sponsor
 
