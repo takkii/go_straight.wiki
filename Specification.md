@@ -45,7 +45,7 @@ It's all about my development style.
 - [x] $HOME/config、ホームフォルダからconfigをロードするときのみrealと同じ動作をします。
 - [x] GitHub Actions、ユニットテストを追加しました。Pythonのバージョンをチェックします。
 - [x] GitHub Actions、Python Packageとしてバッジを追加しました。
-- [x] GitHub Actions、Python 4.x以下でx.5以上のバージョンを指定しました。
+- [x] GitHub Actions、Python 4.x未満でx.5以上のバージョンを指定しました。
 
 ※ Python 3.10.xかまたは3.11.xを初期値にしてください。
 
