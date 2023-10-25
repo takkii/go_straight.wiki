@@ -47,7 +47,7 @@ It's all about my development style.
 - [x] GitHub Actions、Python3系統のみを対象にしました。
 - [x] GitHub Actions、Python3でx.5以上のバージョンを指定しました。
 
-※ Python 3.10.xかまたは3.11.xを初期値にしてください。
+※ go_straightを使うときにPythonのバージョンは、3.10.xかまたは3.11.xを初期値にしてください。
 
 #### Vim/Sponsor
 
