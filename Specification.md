@@ -43,9 +43,9 @@ It's all about my development style.
 - [x] Python3.5以上に対応です。3.4以下では例外が発生します。(3.5≦go_straight＜4.0)
 - [x] Python4がリリースされたとき、ユーザテスト後に条件分岐を更新します。
 - [x] $HOME/config、ホームフォルダからconfigをロードするときのみrealと同じ動作をします。
-- [x] GitHub Actions、ユニットテストを追加しました。Pythonのバージョンをチェックします。
-- [x] GitHub Actions、Python3系統のみを対象にしました。
-- [x] GitHub Actions、Python3でx.5以上のバージョンを指定しました。
+- [x] GitHub Actions設置、ユニットテストを追加しました。単体でPythonのバージョンをチェックします。
+- [x] GitHub Actions設置、Python3系統のみを対象にしました。
+- [x] GitHub Actions設置、Python3でx.5以上のバージョンを指定しました。
 
 ※ go_straightを使うときにPythonのバージョンは、3.10.xかまたは3.11.xを初期値にしてください。
 
