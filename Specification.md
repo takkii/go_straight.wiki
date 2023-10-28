@@ -30,6 +30,10 @@ It's all about my development style.
 
 英語ヘルプを閲覧できます。
 
+> :helptags ~/go_straight/doc
+
+PATH(例): ヘルプPATHを貼り直し
+
 #### 仕様
 
 - [x] Rubyを書きやすく変更する → requireできるファイルパスを辞書に追加しました。
