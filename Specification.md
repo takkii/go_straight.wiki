@@ -50,7 +50,7 @@ PATH(例): ヘルプPATHを貼り直し
 - [x] GitHub Actions設置、ユニットテストを追加しました。単体でPythonのバージョンをチェックします。
 - [x] GitHub Actions設置、Python3系統のみを対象にしました。
 - [x] GitHub Actions設置、Python3でx.5以上のバージョンを指定しました。
-- [x] Neovimで使用するのを止めたため、ホームフォルダ/configから読み込む仕様にしました。
+- [x] Neovim、自前の設定で使用するのを止めたため、ホームフォルダ/configから読み込む仕様に限定しました。
 
 ※ go_straightを使うときにPythonのバージョンは、3.10.xかまたは3.11.xを初期値にしてください。
 
