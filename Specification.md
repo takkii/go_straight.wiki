@@ -50,7 +50,20 @@ PATH(例): ヘルプPATHを貼り直し
 - [x] GitHub Actions: Python 3.5 以上 4.x 以下を指定しました。(3.5 < python < 4.x)
 - [x] Neovim、自前の設定で使用するのを止めたため、ホームフォルダ/configから読み込む仕様に限定しました。
 
-※ go_straightを使うときにPythonのバージョンは、3.5以上4.x以下にしてください！
+※ UNIX環境で、go_straightを使うときにPythonのバージョンは3.5以上4.x以下にしてください！
+
+> Windows11 Homeではpynvimを0.5.0にアップグレードすると、
+
+> deoplete, defx, deniteがレジストリに登録されないため動作しません。
+
+#### requirements.txt
+
+```python
+pynvim == 0.4.3
+...
+```
+
+※ pynvimバージョンを0.4.3に指定してください。
 
 #### Vim/Sponsor
 
