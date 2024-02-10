@@ -44,12 +44,10 @@ PATH(例): ヘルプPATHを貼り直し
 - [x] go_straight.pyとは別にskl_straight.pyを作成しました。
 - [x] skl_straight.py、機械学習を行います。学習先PATHは、コメントアウトで変更可能です。
 - [x] バージョン番号を廃止しました。日付でHEADを管理します。
-- [x] Python3.5以上に対応です。3.4以下では例外が発生します。(3.5≦go_straight＜4.0)
-- [x] Python4がリリースされたとき、ユーザテスト後に条件分岐を更新します。
 - [x] $HOME/config、ホームフォルダからconfigをロードするときのみrealと同じ動作をします。
-- [x] GitHub Actions設置、ユニットテストを追加しました。単体でPythonのバージョンをチェックします。
-- [x] GitHub Actions設置、Python3系統のみを対象にしました。
-- [x] GitHub Actions設置、Python3でx.5以上のバージョンを指定しました。
+- [x] go_straight.py: Python 3.5 以上 3.12 以下を指定しました。(3.5 < python < 3.12)
+- [x] GitHub Actions: ユニットテストを追加しました。単体でPythonのバージョンをチェックします。
+- [x] GitHub Actions: Python 3.5 以上 3.12 以下を指定しました。(3.5 < python < 3.12)
 - [x] Neovim、自前の設定で使用するのを止めたため、ホームフォルダ/configから読み込む仕様に限定しました。
 
 ※ go_straightを使うときにPythonのバージョンは、3.10.xかまたは3.11.xを初期値にしてください。
