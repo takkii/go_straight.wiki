@@ -48,6 +48,7 @@ PATH(例): ヘルプPATHを貼り直し
 - [x] go_straight.py: Python 3.5 以上 4.x 以下を指定しました。(3.5 < python < 4.x)
 - [x] GitHub Actions: ユニットテストを追加しました。単体でPythonのバージョンをチェックします。
 - [x] GitHub Actions: Python 3.5 以上 4.x 以下を指定しました。(3.5 < python < 4.x)
+- [x] GitHub Actions: pakeを実行時、タイムスタンプを表示するようにしました。
 - [x] Neovim、自前の設定で使用するのを止めたため、ホームフォルダ/configから読み込む仕様に限定しました。
 
 ※ UNIX環境:「pynvim == 0.4.3」の指定を解除し「pynvim」に戻してください！
