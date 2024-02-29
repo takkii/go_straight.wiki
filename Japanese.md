@@ -1,5 +1,5 @@
 <div align="right">
-   <p>言語を選択 / 英語 / <a href="https://github.com/takkii/go_straight/wiki/Japanese">日本語</a></p>
+   <p>言語を選択 / <a href="https://github.com/takkii/go_straight/wiki/Specification">英語</a> / 日本語</p>
 </div>
 
 ### 始めに
