@@ -47,9 +47,6 @@ PATH(例): ヘルプPATHを貼り直し
 - [x] GitHub Actions: ユニットテストを追加しました。単体でPythonのバージョンをチェックします。
 - [x] GitHub Actions: Python 3.5 以上 4.x 以下を指定しました。(3.5 < python < 4.x)
 - [x] GitHub Actions: pakeを実行時、タイムスタンプを表示するようにしました。
-
-<s> Neovim、自前の設定で使用するのを止めたため、ホームフォルダ/configから読み込む仕様に限定しました。</s>
-
 - [x] vim-plugを利用して、configフォルダを管理できるようにしました。Neovim/Vim。$HOME/configも動作します。
 
 ※ UNIX環境:「pynvim == 0.4.3」の指定を解除し「pynvim」に戻してください！
