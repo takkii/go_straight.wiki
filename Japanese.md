@@ -50,7 +50,7 @@ PATH(例): ヘルプPATHを貼り直し
 
 <s> Neovim、自前の設定で使用するのを止めたため、ホームフォルダ/configから読み込む仕様に限定しました。</s>
 
-- [x] vim-plug, configフォルダを管理できるようにしました。Neovim/Vim。$HOME/configも動作します。
+- [x] vim-plugを利用して、configフォルダを管理できるようにしました。Neovim/Vim。$HOME/configも動作します。
 
 ※ UNIX環境:「pynvim == 0.4.3」の指定を解除し「pynvim」に戻してください！
 
