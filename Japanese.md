@@ -41,6 +41,7 @@ PATH(例): ヘルプPATHを貼り直し
 - [x] ruby-dictionary3の依存を解消し、辞書ファイルのPATHを固定しました。
 - [x] go_straight.pyとは別にskl_straight.pyを作成しました。
 - [x] skl_straight.py、機械学習を行います。学習先PATHは、コメントアウトで変更可能です。
+- [x] skl_straight.py、機械学習実行時にdaskを利用するように変更しました。
 - [x] バージョン番号を廃止しました。日付でHEADを管理します。
 - [x] $HOME/config、ホームフォルダからconfigをロードするときのみrealと同じ動作をします。
 - [x] go_straight.py: Python 3.5 以上 4.x 以下を指定しました。(3.5 < python < 4.x)
