@@ -42,13 +42,12 @@ PATH(例): ヘルプPATHを貼り直し
 - [x] go_straight.pyとは別にskl_straight.pyを作成しました。
 - [x] skl_straight.py、機械学習を行います。学習先PATHは、コメントアウトで変更可能です。
 - [x] skl_straight.py、機械学習実行時にdaskを利用するように変更しました。
-- [x] バージョン番号を廃止しました。日付でHEADを管理します。
-- [x] $HOME/config、ホームフォルダからconfigをロードするときのみrealと同じ動作をします。
 - [x] go_straight.py: Python 3.5 以上 4.x 以下を指定しました。(3.5 < python < 4.x)
 - [x] GitHub Actions: ユニットテストを追加しました。単体でPythonのバージョンをチェックします。
 - [x] GitHub Actions: Python 3.5 以上 4.x 以下を指定しました。(3.5 < python < 4.x)
 - [x] GitHub Actions: pakeを実行時、タイムスタンプを表示するようにしました。
 - [x] Neovim/Vim: vim-plugを利用して、configフォルダを管理できるようにしました。$HOME/configも動作します。
+- [x] install.rb/uninstall.rb、廃止しました。vim-plugで管理できる仕様にしたためです。
 
 ※ UNIX環境:「pynvim == 0.4.3」の指定を解除し「pynvim」に戻してください！
 
