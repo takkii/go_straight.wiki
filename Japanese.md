@@ -48,6 +48,7 @@ PATH(例): ヘルプPATHを貼り直し
 - [x] GitHub Actions: pakeを実行時、タイムスタンプを表示するようにしました。
 - [x] Neovim/Vim: vim-plugを利用して、configフォルダを管理できるようにしました。$HOME/configも動作します。
 - [x] install.rb/uninstall.rb、廃止しました。vim-plugで管理できる仕様にしたためです。
+- [x] Windows環境では、Python 3.11.9はdeoplete.nvimやdefxなどで十分に動作しません。Python 3.11.8 を利用してください。
 
 ※ UNIX環境:「pynvim == 0.4.3」の指定を解除し「pynvim」に戻してください！
 
@@ -64,7 +65,7 @@ pynvim == 0.4.3
 ...
 ```
 
-※ 推奨: Python 3.11.x and pynvim 0.4.3 に指定してください。
+※ 推奨: Python 3.11.8 と pynvim 0.4.3 に指定してください。
 
 #### Vimスポンサー
 
