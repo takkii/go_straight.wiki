@@ -6,7 +6,7 @@
 
 - 私は、Windows11 Home環境からNeovimの使用を止めました。
 
-- Windowsで作った環境を組み替えて、Rocky Linux 9を仮想環境で使っています。
+- Windowsで作った開発環境を組み替えて、最小構成のRocky Linux 9を仮想環境で使っています。
 
 ```markdown
 ※ Python3.11.9で破壊的な変更があったためです。今後もNeovimをWindowsで使いません。
