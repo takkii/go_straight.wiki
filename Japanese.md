@@ -60,12 +60,14 @@ PATH(例): ヘルプPATHを貼り直し
 - [x] install.rb/uninstall.rb、廃止しました。vim-plugで管理できる仕様にしたためです。
 - [x] Windows環境、Python 3.11.9はdeoplete.nvimなどで十分に動作しません。Python 3.11.8 を利用してください。
 
-※ UNIX環境:「pynvim == 0.4.3」の指定を解除し「pynvim」に戻してください！
+※ UNIX環境に最適化してあります。WindowsでNeovimは非推奨です。私も使いません。
 
 ```markdown
 Windows11 Homeではpynvimを0.5.0にアップグレードすると、
 
 deoplete, defx, deniteがレジストリに登録されないため動作しません。
+
+requirements.txt、pynvim == 0.4.3のバージョンを追加してください！
 ```
 
 #### requirements.txt
@@ -75,7 +77,7 @@ pynvim == 0.4.3
 ...
 ```
 
-※ 推奨: Python 3.11.8 と pynvim 0.4.3 に指定してください。
+※ Windows環境Neovim、どうしてもというとき: Python 3.11.8 と pynvim 0.4.3 に指定してください!
 
 #### Vimスポンサー
 
